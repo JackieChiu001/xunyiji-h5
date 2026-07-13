@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <title>我的预约 · 寻遗记</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bookings-page no-tabbar">
+  <div class="nav-bar solid">
+    <div class="nav-back" id="navBack"><div class="back-arrow"></div></div>
+    <div class="nav-title">我的预约</div>
+    <div class="nav-placeholder"></div>
+  </div>
+
+  <div class="bookings-tab">
+    <div class="tab active" data-tab="all">全部</div>
+    <div class="tab" data-tab="confirmed">已确认</div>
+    <div class="tab" data-tab="pending">待确认</div>
+  </div>
+
+  <div class="booking-list-scroll" id="bookingListScroll">
+    <div id="bookingList"></div>
+    <div class="empty-state" id="emptyState" style="display:none;">
+      <div class="empty-icon">📅</div>
+      <div class="empty-text">暂无预约记录</div>
+      <div class="empty-hint">去发现页预约心仪的非遗体验吧</div>
+    </div>
+  </div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/my-bookings.js" defer></script>
+</body>
+</html>

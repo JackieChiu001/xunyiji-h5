@@ -1,0 +1,2837 @@
+{
+  "meta": {
+    "mapImage": "images/image_0_yi19x4.jpg",
+    "mapRegion": "四川",
+    "version": "2.0",
+    "totalPoints": 77,
+    "description": "寻遗记四川非遗数据库，覆盖21市州，含世界级/国家级/省级/市级共77个点位"
+  },
+  "categories": [
+    {
+      "id": 0,
+      "name": "全部"
+    },
+    {
+      "id": 1,
+      "name": "传统手工艺"
+    },
+    {
+      "id": 2,
+      "name": "传统美术"
+    },
+    {
+      "id": 3,
+      "name": "传统技艺"
+    },
+    {
+      "id": 4,
+      "name": "表演艺术"
+    },
+    {
+      "id": 5,
+      "name": "民俗节日"
+    },
+    {
+      "id": 6,
+      "name": "传统体育"
+    },
+    {
+      "id": 7,
+      "name": "民间文学"
+    }
+  ],
+  "points": [
+    {
+      "id": 1,
+      "name": "蜀锦织造技艺",
+      "shortName": "蜀锦",
+      "character": "锦",
+      "level": "world",
+      "levelText": "世界级非遗",
+      "category": "传统手工艺",
+      "studio": "成都蜀锦织绣博物馆",
+      "location": "成都市青羊区浣花溪畔",
+      "lat": 30.66,
+      "lng": 104.03,
+      "position": {
+        "top": "51%",
+        "left": "49%"
+      },
+      "pinSize": 22,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "两千年织锦技艺，花楼机织就经纬乾坤",
+      "fullDescription": "蜀锦是中国四大名锦之首，始于春秋战国，兴于汉唐，至今已有两千余年历史。蜀锦以经向彩条和彩条添花为特色，图案繁华、织纹精细、配色典雅，是一种具有民族特色和地方风格的多彩织锦。2006年列入国家级非遗，2009年列入世界非遗名录。",
+      "openTime": "周二至周日 09:00-17:30（周一闭馆）",
+      "story": "蜀锦的故事可以追溯到两千多年前。西汉时，成都因蜀锦织造盛况空前而得名\"锦官城\"。织工们操作花楼机，一人在上提花，一人在下织纬，两人配合默契，每天仅能织出几寸锦缎。唐代蜀锦通过丝绸之路远销西域和中亚，成为东西方文化交流的重要载体。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "织机观摩讲解",
+          "price": 68,
+          "duration": "约1小时"
+        },
+        {
+          "id": 2,
+          "name": "小型织锦体验",
+          "price": 128,
+          "duration": "约2小时"
+        },
+        {
+          "id": 3,
+          "name": "蜀锦工作坊（半日）",
+          "price": 268,
+          "duration": "约3小时"
+        }
+      ],
+      "transport": "市区内，地铁4号线草堂北路站",
+      "duration": "2小时",
+      "city": "成都"
+    },
+    {
+      "id": 2,
+      "name": "蜀绣",
+      "shortName": "蜀绣",
+      "character": "绣",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统手工艺",
+      "studio": "成都蜀绣博物馆",
+      "location": "成都市郫都区安靖镇",
+      "lat": 30.82,
+      "lng": 103.93,
+      "position": {
+        "top": "47%",
+        "left": "46%"
+      },
+      "pinSize": 20,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "针脚平齐，片线光亮，天府之国的丝线艺术",
+      "fullDescription": "蜀绣又称\"川绣\"，与苏绣、湘绣、粤绣齐名，为中国四大名绣之一。蜀绣以软缎、彩丝为主要原料，其绣刺技法甚为独特，至少有100种以上精巧的针法绣技。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "蜀绣源于周，兴于汉，盛于唐。早在西汉，蜀锦蜀绣就已名扬天下。汉代文学家扬雄在《蜀都赋》中就有\"挥肱织锦\"\"展帛刺绣\"的描写。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "刺绣观摩讲解",
+          "price": 48,
+          "duration": "约1小时"
+        },
+        {
+          "id": 2,
+          "name": "手帕刺绣体验",
+          "price": 158,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "地铁2号线转公交P20路至安靖镇",
+      "duration": "1.5小时",
+      "city": "成都"
+    },
+    {
+      "id": 3,
+      "name": "川剧变脸",
+      "shortName": "川剧",
+      "character": "戏",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "表演艺术",
+      "studio": "蜀风雅韵剧院",
+      "location": "成都市青羊区琴台路",
+      "lat": 30.66,
+      "lng": 104.04,
+      "position": {
+        "top": "46%",
+        "left": "52%"
+      },
+      "pinSize": 20,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "变脸吐火滚灯，巴蜀戏曲的瑰宝",
+      "fullDescription": "川剧是四川文化的一大特色，变脸是川剧表演艺术中重要的组成部分，是历代川剧艺人共同创造并传承下来的艺术瑰宝。",
+      "openTime": "每晚 20:00-21:30（演出场次）",
+      "story": "变脸的手法大体上分为三种：\"抹脸\"、\"吹脸\"、\"扯脸\"。此外还有一种\"运气\"变脸。相传\"变脸\"是古代人类面对凶猛野兽时，为了生存把自己脸部用不同方式勾画出不同形态，以吓唬入侵野兽。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "川剧变脸演出（VIP）",
+          "price": 260,
+          "duration": "约90分钟"
+        },
+        {
+          "id": 2,
+          "name": "变脸体验课",
+          "price": 388,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "地铁2号线通惠门站",
+      "duration": "1.5小时",
+      "city": "成都"
+    },
+    {
+      "id": 4,
+      "name": "成都漆艺",
+      "shortName": "漆艺",
+      "character": "漆",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统手工艺",
+      "studio": "成都漆艺厂",
+      "location": "成都市锦江区",
+      "lat": 30.65,
+      "lng": 104.08,
+      "position": {
+        "top": "49%",
+        "left": "53%"
+      },
+      "pinSize": 18,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "雕花填彩，三千年雕银丝光",
+      "fullDescription": "成都漆艺是中国最早的漆艺之一，已有三千多年历史。以雕花填彩、雕银丝光、隐花变涂等技法著称。",
+      "openTime": "周一至周六 09:00-17:00",
+      "story": "成都漆艺起源于商周时期，金沙遗址出土的漆器残片证明早在3000多年前，蜀人就已掌握了漆艺技术。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "漆艺观摩",
+          "price": 30,
+          "duration": "约40分钟"
+        },
+        {
+          "id": 2,
+          "name": "漆艺书签体验",
+          "price": 168,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "地铁2号线东门大桥站",
+      "duration": "1.5小时",
+      "city": "成都"
+    },
+    {
+      "id": 5,
+      "name": "德格印经院藏族雕版印刷技艺",
+      "shortName": "印经院",
+      "character": "经",
+      "level": "world",
+      "levelText": "世界级非遗",
+      "category": "传统手工艺",
+      "studio": "德格印经院",
+      "location": "甘孜州德格县更庆镇",
+      "lat": 31.81,
+      "lng": 98.58,
+      "position": {
+        "top": "28%",
+        "left": "16%"
+      },
+      "pinSize": 20,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "雪山下的文化宝库，藏文化百科全书",
+      "fullDescription": "德格印经院素有\"藏文化大百科全书\"\"雪山下的宝库\"之盛名，始建于1729年，是藏区三大印经院之首。",
+      "openTime": "全天开放 08:00-18:00",
+      "story": "德格印经院由德格四十二世土司却吉·丹巴泽仁创建，历经16年建成。院内珍藏各种典籍830余部，木刻印版29万余块。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "印经院参观+讲解",
+          "price": 50,
+          "duration": "约2小时"
+        },
+        {
+          "id": 2,
+          "name": "传统印经体验",
+          "price": 120,
+          "duration": "约1小时"
+        }
+      ],
+      "transport": "需从成都乘车至康定，再转车至德格",
+      "duration": "半天",
+      "city": "甘孜"
+    },
+    {
+      "id": 6,
+      "name": "藏族唐卡",
+      "shortName": "唐卡",
+      "character": "唐",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统美术",
+      "studio": "甘孜唐卡画院",
+      "location": "甘孜州甘孜县",
+      "lat": 31.62,
+      "lng": 99.97,
+      "position": {
+        "top": "31%",
+        "left": "22%"
+      },
+      "pinSize": 18,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "笔尖上的修行，藏地千年壁画艺术",
+      "fullDescription": "唐卡是藏族文化中一种独具特色的绘画艺术形式，用明亮的色彩描绘出神圣的佛的世界。",
+      "openTime": "周一至周日 09:00-18:00",
+      "story": "唐卡的绘制要求严苛、程序极为复杂，必须按照经书中的仪轨及上师的要求进行，包括绘前仪式、制作画布、构图起稿、着色染色、勾线定型、铺金描银、开眼、缝裱开光等一整套工艺程序。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "唐卡观摩讲解",
+          "price": 60,
+          "duration": "约1小时"
+        },
+        {
+          "id": 2,
+          "name": "迷你唐卡体验",
+          "price": 198,
+          "duration": "约3小时"
+        }
+      ],
+      "transport": "成都飞康定或乘大巴至甘孜县",
+      "duration": "半天",
+      "city": "甘孜"
+    },
+    {
+      "id": 7,
+      "name": "羌绣",
+      "shortName": "羌绣",
+      "character": "羌",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统手工艺",
+      "studio": "汶川羌绣传习所",
+      "location": "阿坝州汶川县",
+      "lat": 31.47,
+      "lng": 103.59,
+      "position": {
+        "top": "38%",
+        "left": "36%"
+      },
+      "pinSize": 18,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "云朵上的民族，针线间的千年传承",
+      "fullDescription": "羌绣是羌族人民在长期的生产生活中创造出来的一种手工刺绣技艺，是羌族文化的重要组成部分。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "羌族是华夏民族最古老的民族之一，羌绣是羌族妇女必备的技能，少女从小就开始学习刺绣。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "羌绣观摩",
+          "price": 30,
+          "duration": "约40分钟"
+        },
+        {
+          "id": 2,
+          "name": "羌绣小荷包体验",
+          "price": 98,
+          "duration": "约1.5小时"
+        }
+      ],
+      "transport": "成都茶店子客运站乘车至汶川",
+      "duration": "1.5小时",
+      "city": "阿坝"
+    },
+    {
+      "id": 8,
+      "name": "羌族年节",
+      "shortName": "羌年",
+      "character": "年",
+      "level": "world",
+      "levelText": "世界级非遗",
+      "category": "民俗节日",
+      "studio": "茂县羌城",
+      "location": "阿坝州茂县",
+      "lat": 31.68,
+      "lng": 103.85,
+      "position": {
+        "top": "35%",
+        "left": "38%"
+      },
+      "pinSize": 18,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "十月初一过大年，莎朗舞跳起来",
+      "fullDescription": "羌年是羌族人民最重要的传统节日，于每年农历十月初一举行庆典，一般为3-5天。",
+      "openTime": "农历十月初一（每年11月左右）",
+      "story": "相传羌族先民在远古时期因战乱被迫迁徙，历尽艰辛到达岷江上游定居，为纪念死去的族人、感谢上天和祖先的护佑，便在每年庄稼丰收后举行祭祀仪式。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "羌年庆典体验（期间限定）",
+          "price": 88,
+          "duration": "约半天"
+        }
+      ],
+      "transport": "成都茶店子客运站乘车至茂县",
+      "duration": "半天",
+      "city": "阿坝"
+    },
+    {
+      "id": 9,
+      "name": "彝族火把节",
+      "shortName": "火把节",
+      "character": "火",
+      "level": "world",
+      "levelText": "世界级非遗",
+      "category": "民俗节日",
+      "studio": "西昌火把广场",
+      "location": "凉山州西昌市",
+      "lat": 27.89,
+      "lng": 102.26,
+      "position": {
+        "top": "75%",
+        "left": "33%"
+      },
+      "pinSize": 20,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "东方狂欢节，火的盛典",
+      "fullDescription": "彝族火把节是彝族最隆重盛大的传统节日，每年农历六月二十四至二十七日举行，有着深厚的民俗文化内涵，被称为\"东方的狂欢节\"。",
+      "openTime": "农历六月二十四（每年7-8月）",
+      "story": "火把节的由来有多种说法，最广为流传的是：远古时期天神恩梯古兹派差神到人间收税，被彝族英雄黑体拉巴击败，天神放出天虫祸害庄稼，人们便点燃火把烧虫抗灾。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "火把节开幕式观礼",
+          "price": 188,
+          "duration": "约3小时"
+        },
+        {
+          "id": 2,
+          "name": "火把夜游体验",
+          "price": 58,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都飞西昌约1小时，或乘火车约10小时",
+      "duration": "半天",
+      "city": "凉山"
+    },
+    {
+      "id": 10,
+      "name": "凉山彝族漆器",
+      "shortName": "漆器",
+      "character": "彝",
+      "level": "provincial",
+      "levelText": "省级非遗",
+      "category": "传统手工艺",
+      "studio": "喜德彝族漆器工坊",
+      "location": "凉山州喜德县",
+      "lat": 28.31,
+      "lng": 102.41,
+      "position": {
+        "top": "70%",
+        "left": "36%"
+      },
+      "pinSize": 16,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "黑红黄三色，鹰爪杯的古老技艺",
+      "fullDescription": "彝族漆器是彝族传统文化的重要组成部分，以黑、红、黄三色为主色调，图案多为日月星辰、山川河流、花鸟虫鱼。",
+      "openTime": "周一至周六 09:00-17:00",
+      "story": "彝族漆器相传由狄一伙普创始，距今已有1600多年历史。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "漆器观摩",
+          "price": 20,
+          "duration": "约30分钟"
+        },
+        {
+          "id": 2,
+          "name": "小木碗彩绘体验",
+          "price": 88,
+          "duration": "约1.5小时"
+        }
+      ],
+      "transport": "西昌乘车至喜德约1小时",
+      "duration": "1.5小时",
+      "city": "凉山"
+    },
+    {
+      "id": 11,
+      "name": "绵竹木版年画",
+      "shortName": "年画",
+      "character": "画",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统美术",
+      "studio": "绵竹年画村",
+      "location": "德阳市绵竹市孝德镇",
+      "lat": 31.34,
+      "lng": 104.2,
+      "position": {
+        "top": "42%",
+        "left": "55%"
+      },
+      "pinSize": 18,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "南派门神，填水脚年画里的年味",
+      "fullDescription": "绵竹年画是中国四大年画之一，因产于竹纸之乡绵竹而得名，始于北宋，盛于明清。",
+      "openTime": "周二至周日 09:00-17:30",
+      "story": "绵竹年画起源于北宋，兴于明代，盛于清代。清乾隆、嘉庆年间，绵竹全县有大小年画作坊300多家，年画艺人逾千名。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "年画村参观",
+          "price": 0,
+          "duration": "自由参观"
+        },
+        {
+          "id": 2,
+          "name": "年画涂色体验",
+          "price": 68,
+          "duration": "约1小时"
+        },
+        {
+          "id": 3,
+          "name": "年画拓印体验",
+          "price": 128,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都东站乘高铁至绵竹站约40分钟",
+      "duration": "2小时",
+      "city": "德阳"
+    },
+    {
+      "id": 12,
+      "name": "自贡灯会",
+      "shortName": "灯会",
+      "character": "灯",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "民俗节日",
+      "studio": "自贡彩灯公园",
+      "location": "自贡市自流井区",
+      "lat": 29.35,
+      "lng": 104.77,
+      "position": {
+        "top": "65%",
+        "left": "62%"
+      },
+      "pinSize": 20,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "天下第一灯，火树银花不夜城",
+      "fullDescription": "自贡灯会是南国灯城自贡的传统民俗文化活动，以其气势壮观、规模宏大、精巧别致而闻名中外，被誉为\"天下第一灯\"。",
+      "openTime": "春节期间（1-3月）每日 17:00-22:30",
+      "story": "自贡灯会始于唐宋，兴于明清，盛于当代。早在唐宋年间自贡地区就有了新年赏灯的习俗。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "灯会门票",
+          "price": 168,
+          "duration": "约3小时"
+        },
+        {
+          "id": 2,
+          "name": "彩灯制作体验（暑期）",
+          "price": 198,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都东站乘高铁至自贡站约1小时",
+      "duration": "3小时",
+      "city": "自贡"
+    },
+    {
+      "id": 13,
+      "name": "自贡井盐深钻汲制技艺",
+      "shortName": "盐井",
+      "character": "盐",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统技艺",
+      "studio": "自贡盐业历史博物馆",
+      "location": "自贡市自流井区解放路",
+      "lat": 29.36,
+      "lng": 104.78,
+      "position": {
+        "top": "64%",
+        "left": "61%"
+      },
+      "pinSize": 16,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "千米古盐井，世界钻井之父",
+      "fullDescription": "自贡井盐深钻汲制技艺是中国古代盐业生产的重要技艺，被誉为\"世界钻井之父\"。",
+      "openTime": "周二至周日 08:30-17:30",
+      "story": "自贡盐业生产始于东汉章帝时期，距今已有近两千年历史。清道光年间自贡燊海井凿达1001.42米，是世界上第一口人工钻凿的超千米深井。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "盐业博物馆参观",
+          "price": 25,
+          "duration": "约1.5小时"
+        },
+        {
+          "id": 2,
+          "name": "古盐井制盐观摩",
+          "price": 40,
+          "duration": "约1小时"
+        }
+      ],
+      "transport": "成都东站乘高铁至自贡站约1小时",
+      "duration": "2小时",
+      "city": "自贡"
+    },
+    {
+      "id": 14,
+      "name": "五粮液传统酿造技艺",
+      "shortName": "五粮液",
+      "character": "酒",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统技艺",
+      "studio": "五粮液酒文化博览馆",
+      "location": "宜宾市翠屏区",
+      "lat": 28.75,
+      "lng": 104.63,
+      "position": {
+        "top": "71%",
+        "left": "55%"
+      },
+      "pinSize": 18,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "五种粮食酿出的琼浆玉液",
+      "fullDescription": "五粮液酒传统酿造技艺是中国浓香型白酒的典型代表，以高粱、大米、糯米、小麦、玉米五种粮食为原料。",
+      "openTime": "周一至周日 08:30-17:30",
+      "story": "五粮液酿造始于明初，至今已有600多年历史。明初古窖池群至今仍在使用，是中国现存最早的地穴式曲酒发酵窖池。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "酒文化博览馆参观",
+          "price": 40,
+          "duration": "约1.5小时"
+        },
+        {
+          "id": 2,
+          "name": "酿酒车间参观+品鉴",
+          "price": 128,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都东站乘高铁至宜宾西站约1.5小时",
+      "duration": "2小时",
+      "city": "宜宾"
+    },
+    {
+      "id": 15,
+      "name": "泸州油纸伞",
+      "shortName": "油纸伞",
+      "character": "伞",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统手工艺",
+      "studio": "分水油纸伞厂",
+      "location": "泸州市江阳区分水岭镇",
+      "lat": 28.85,
+      "lng": 105.44,
+      "position": {
+        "top": "71%",
+        "left": "72%"
+      },
+      "pinSize": 18,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "雨巷中的中国伞，400年的坚守",
+      "fullDescription": "泸州分水油纸伞是中国伞业的\"活化石\"，始于明末清初，至今已有400多年历史，是目前中国油纸伞行业中唯一的国家级非遗。",
+      "openTime": "周一至周六 08:00-18:00",
+      "story": "分水油纸伞的制作工艺十分复杂，从削竹到绘制图案共有90多道工序，使用上百种工具。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "油纸伞制作观摩",
+          "price": 20,
+          "duration": "约40分钟"
+        },
+        {
+          "id": 2,
+          "name": "油纸伞手绘体验",
+          "price": 168,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都乘高铁至泸州站约1.5小时",
+      "duration": "2小时",
+      "city": "泸州"
+    },
+    {
+      "id": 16,
+      "name": "泸州老窖酒酿制技艺",
+      "shortName": "老窖",
+      "character": "窖",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统技艺",
+      "studio": "泸州老窖旅游区",
+      "location": "泸州市江阳区",
+      "lat": 28.87,
+      "lng": 105.43,
+      "position": {
+        "top": "68%",
+        "left": "69%"
+      },
+      "pinSize": 16,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "国宝窖池，浓香正宗",
+      "fullDescription": "泸州老窖酒传统酿造技艺是中国浓香型白酒酿造技艺的典型代表，拥有我国建造最早、连续使用时间最长、保护最完整的1573国宝窖池群。",
+      "openTime": "周一至周日 08:00-18:00",
+      "story": "泸州老窖始于明万历年间（1573年），国宝窖池群至今已连续使用450年，是全国重点文物保护单位。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "1573国宝窖池参观",
+          "price": 100,
+          "duration": "约1.5小时"
+        }
+      ],
+      "transport": "成都乘高铁至泸州站约1.5小时",
+      "duration": "1.5小时",
+      "city": "泸州"
+    },
+    {
+      "id": 17,
+      "name": "青神竹编",
+      "shortName": "青神",
+      "character": "竹",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统手工艺",
+      "studio": "中国竹编艺术之乡",
+      "location": "眉山市青神县南城镇",
+      "lat": 29.83,
+      "lng": 103.85,
+      "position": {
+        "top": "57%",
+        "left": "44%"
+      },
+      "pinSize": 18,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "细如发丝，薄如蝉翼的竹丝艺术",
+      "fullDescription": "青神竹编是四川青神县的传统手工艺品，历史悠久，始于战国时期，以其精细的工艺著称。",
+      "openTime": "周二至周日 08:30-17:30",
+      "story": "青神竹编起源于唐代，到了明清时期已经有了相当的规模和水平。一张竹编画需要数百根细如发丝的竹丝编织而成。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "竹编博物馆参观",
+          "price": 30,
+          "duration": "约1小时"
+        },
+        {
+          "id": 2,
+          "name": "竹编小动物体验",
+          "price": 88,
+          "duration": "约1.5小时"
+        }
+      ],
+      "transport": "成都东站乘高铁至青神站约40分钟",
+      "duration": "2小时",
+      "city": "眉山"
+    },
+    {
+      "id": 18,
+      "name": "瓷胎竹编",
+      "shortName": "竹编",
+      "character": "瓷",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统手工艺",
+      "studio": "邛崃竹编博物馆",
+      "location": "成都市邛崃市平乐古镇",
+      "lat": 30.38,
+      "lng": 103.47,
+      "position": {
+        "top": "54%",
+        "left": "42%"
+      },
+      "pinSize": 16,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "竹丝扣瓷，以竹编包裹瓷器的绝技",
+      "fullDescription": "瓷胎竹编又称\"竹丝扣瓷\"，是四川成都邛崃市的传统手工艺品，以景德镇瓷器为胎，用纤细如发的竹丝编织依胎成型。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "瓷胎竹编始于清代同治年间，由民间艺人张国正创制。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "竹编观摩讲解",
+          "price": 30,
+          "duration": "约40分钟"
+        },
+        {
+          "id": 2,
+          "name": "竹编杯垫体验",
+          "price": 98,
+          "duration": "约1.5小时"
+        }
+      ],
+      "transport": "成都茶店子客运站乘车至邛崃平乐古镇",
+      "duration": "2小时",
+      "city": "成都"
+    },
+    {
+      "id": 19,
+      "name": "乐山大佛雕凿技艺",
+      "shortName": "大佛",
+      "character": "佛",
+      "level": "world",
+      "levelText": "世界级非遗",
+      "category": "传统技艺",
+      "studio": "乐山大佛景区",
+      "location": "乐山市市中区",
+      "lat": 29.55,
+      "lng": 103.77,
+      "position": {
+        "top": "60%",
+        "left": "46%"
+      },
+      "pinSize": 20,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "山是一尊佛，佛是一座山",
+      "fullDescription": "乐山大佛又名凌云大佛，为弥勒佛坐像，通高71米，是中国最大的一尊摩崖石刻造像。1996年列入世界文化与自然双重遗产。",
+      "openTime": "旺季（4-10月）07:30-18:30；淡季 08:00-17:30",
+      "story": "乐山大佛开凿于唐代开元元年（713年），由海通和尚发起，历经三代工匠90年时间才完成。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "乐山大佛景区门票",
+          "price": 80,
+          "duration": "约3小时"
+        },
+        {
+          "id": 2,
+          "name": "景区讲解+游船观佛",
+          "price": 218,
+          "duration": "约2.5小时"
+        }
+      ],
+      "transport": "成都东站乘高铁至乐山站约1小时",
+      "duration": "3小时",
+      "city": "乐山"
+    },
+    {
+      "id": 20,
+      "name": "峨眉武术",
+      "shortName": "峨眉",
+      "character": "武",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统体育",
+      "studio": "峨眉山武术文化村",
+      "location": "乐山市峨眉山市",
+      "lat": 29.6,
+      "lng": 103.48,
+      "position": {
+        "top": "58%",
+        "left": "40%"
+      },
+      "pinSize": 16,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "佛门圣地的武林绝学",
+      "fullDescription": "峨眉武术与少林、武当共为中华武术三大流派，起源于峨眉山，已有3000多年历史。",
+      "openTime": "周二至周日 09:00-18:00",
+      "story": "相传峨眉武术由司徒玄空在峨眉山创编，他模仿白猿动作创造了\"通臂拳\"。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "武术表演观摩",
+          "price": 68,
+          "duration": "约1小时"
+        },
+        {
+          "id": 2,
+          "name": "基础功夫体验课",
+          "price": 158,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都东站乘高铁至峨眉山站约1.5小时",
+      "duration": "2小时",
+      "city": "乐山"
+    },
+    {
+      "id": 21,
+      "name": "郫县豆瓣传统制作技艺",
+      "shortName": "豆瓣",
+      "character": "豆",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统技艺",
+      "studio": "丹丹郫县豆瓣博物馆",
+      "location": "成都市郫都区安德街道",
+      "lat": 30.83,
+      "lng": 103.88,
+      "position": {
+        "top": "49%",
+        "left": "44%"
+      },
+      "pinSize": 16,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "川菜之魂，翻晒露三年方出缸",
+      "fullDescription": "郫县豆瓣是四川省成都市郫都区特产，中国地理标志产品，有\"川菜之魂\"之称。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "郫县豆瓣始于清康熙年间，相传由福建人陈益兼在入蜀途中发现蚕豆发霉后食用味道鲜美而创制。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "豆瓣博物馆参观",
+          "price": 20,
+          "duration": "约1小时"
+        },
+        {
+          "id": 2,
+          "name": "郫县豆瓣酿造体验",
+          "price": 88,
+          "duration": "约1小时"
+        }
+      ],
+      "transport": "地铁2号线至犀浦站转公交P20路",
+      "duration": "1.5小时",
+      "city": "成都"
+    },
+    {
+      "id": 22,
+      "name": "川北王皮影",
+      "shortName": "皮影",
+      "character": "影",
+      "level": "world",
+      "levelText": "世界级非遗",
+      "category": "表演艺术",
+      "studio": "阆中王皮影博物馆",
+      "location": "南充市阆中古城",
+      "lat": 31.56,
+      "lng": 105.97,
+      "position": {
+        "top": "46%",
+        "left": "70%"
+      },
+      "pinSize": 18,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "一张牛皮演绎千秋故事",
+      "fullDescription": "川北王皮影是四川皮影戏的重要流派，被誉为\"电影之父\"，2008年列入国家级非遗，2011年列入世界非遗名录。",
+      "openTime": "周一至周日 09:00-20:00",
+      "story": "阆中皮影始于宋代，王氏家族传承至今已历八代，其创始人王家禄曾为慈禧太后演出。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "皮影戏观演",
+          "price": 80,
+          "duration": "约40分钟"
+        },
+        {
+          "id": 2,
+          "name": "皮影制作体验",
+          "price": 128,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都乘高铁至阆中站约2.5小时",
+      "duration": "2小时",
+      "city": "南充"
+    },
+    {
+      "id": 23,
+      "name": "南溪豆腐干制作技艺",
+      "shortName": "豆干",
+      "character": "腐",
+      "level": "provincial",
+      "levelText": "省级非遗",
+      "category": "传统技艺",
+      "studio": "南溪豆干文化展示馆",
+      "location": "宜宾市南溪区",
+      "lat": 28.84,
+      "lng": 104.96,
+      "position": {
+        "top": "69%",
+        "left": "59%"
+      },
+      "pinSize": 14,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "方寸之间的味觉记忆",
+      "fullDescription": "南溪豆腐干始于清光绪年间，以南溪本地优质黄豆为原料，经多道工序精制而成。",
+      "openTime": "周一至周日 09:00-17:00",
+      "story": "南溪豆腐干创始人为郭显清，他在清朝光绪年间开设了\"郭大良心\"豆干作坊，开创了南溪豆腐干制作的历史。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "豆干制作观摩+品尝",
+          "price": 25,
+          "duration": "约1小时"
+        }
+      ],
+      "transport": "成都乘高铁至宜宾西站约1.5小时，转公交至南溪",
+      "duration": "1小时",
+      "city": "宜宾"
+    },
+    {
+      "id": 24,
+      "name": "夹江年画",
+      "shortName": "年画",
+      "character": "年",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统美术",
+      "studio": "夹江年画研究所",
+      "location": "乐山市夹江县",
+      "lat": 29.74,
+      "lng": 103.57,
+      "position": {
+        "top": "55%",
+        "left": "39%"
+      },
+      "pinSize": 14,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "青衣江畔的古老门神",
+      "fullDescription": "夹江年画与绵竹年画、梁平年画并称\"四川三大年画\"，始于明代，盛于清代。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "夹江因盛产国画纸和年画用纸而被誉为\"蜀纸之乡\"，年画制作依托本地优质纸张得以兴盛。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "年画观摩讲解",
+          "price": 20,
+          "duration": "约40分钟"
+        },
+        {
+          "id": 2,
+          "name": "年画拓印体验",
+          "price": 88,
+          "duration": "约1.5小时"
+        }
+      ],
+      "transport": "成都乘高铁至乐山站转公交至夹江",
+      "duration": "1.5小时",
+      "city": "乐山"
+    },
+    {
+      "id": 25,
+      "name": "白花石刻",
+      "shortName": "石刻",
+      "character": "石",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统手工艺",
+      "studio": "白花石刻传习所",
+      "location": "广元市利州区",
+      "lat": 32.44,
+      "lng": 105.84,
+      "position": {
+        "top": "30%",
+        "left": "68%"
+      },
+      "pinSize": 16,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "白花石上的精雕细琢",
+      "fullDescription": "白花石刻是四川广元的传统手工艺品，始于清咸丰年间，利用当地产的赤(白)花石雕刻而成。",
+      "openTime": "周一至周六 09:00-17:00",
+      "story": "白花石刻由广元昭化人魏宗敬于清咸丰年间创始，后经传承发展成为独具特色的石雕艺术。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "石刻观摩",
+          "price": 15,
+          "duration": "约30分钟"
+        },
+        {
+          "id": 2,
+          "name": "小摆件雕刻体验",
+          "price": 168,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都乘高铁至广元站约1.5小时",
+      "duration": "2小时",
+      "city": "广元"
+    },
+    {
+      "id": 26,
+      "name": "藏族格萨尔彩绘石刻",
+      "shortName": "格萨尔",
+      "character": "王",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统美术",
+      "studio": "色达格萨尔文化博物馆",
+      "location": "甘孜州色达县",
+      "lat": 32.28,
+      "lng": 100.33,
+      "position": {
+        "top": "25%",
+        "left": "25%"
+      },
+      "pinSize": 16,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "英雄史诗镌刻在玛尼石上",
+      "fullDescription": "格萨尔彩绘石刻是藏族英雄史诗《格萨尔》文化的重要载体，以玛尼石雕刻彩绘的形式表现格萨尔王故事。",
+      "openTime": "周二至周日 09:00-17:30",
+      "story": "《格萨尔王传》是世界上最长的英雄史诗，全长约100多万诗行，讲述了格萨尔王降妖伏魔、抑强扶弱的英雄事迹。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "格萨尔博物馆参观",
+          "price": 30,
+          "duration": "约1小时"
+        }
+      ],
+      "transport": "成都自驾或包车至色达（约10小时）",
+      "duration": "半天",
+      "city": "甘孜"
+    },
+    {
+      "id": 27,
+      "name": "南路边茶制作技艺",
+      "shortName": "藏茶",
+      "character": "茶",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统技艺",
+      "studio": "雅安藏茶村",
+      "location": "雅安市雨城区",
+      "lat": 29.98,
+      "lng": 103.01,
+      "position": {
+        "top": "51%",
+        "left": "34%"
+      },
+      "pinSize": 18,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "茶马古道上的黑金砖",
+      "fullDescription": "南路边茶即雅安藏茶，是中国黑茶的典型代表，自唐代以来就是茶马古道上的主要商品。",
+      "openTime": "周一至周日 08:30-18:00",
+      "story": "雅安藏茶制作始于唐贞观年间，至今已有1300多年历史，是专为藏族同胞制作的边销茶。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "藏茶博物馆参观",
+          "price": 30,
+          "duration": "约1小时"
+        },
+        {
+          "id": 2,
+          "name": "藏茶制茶体验+品茶",
+          "price": 128,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都乘高铁至雅安站约1小时",
+      "duration": "2小时",
+      "city": "雅安"
+    },
+    {
+      "id": 28,
+      "name": "巴中翻山铰子",
+      "shortName": "铰子",
+      "character": "铰",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "表演艺术",
+      "studio": "平昌县文化馆",
+      "location": "巴中市平昌县",
+      "lat": 31.58,
+      "lng": 107.1,
+      "position": {
+        "top": "43%",
+        "left": "78%"
+      },
+      "pinSize": 14,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "翻飞的铰子舞出巴山魂",
+      "fullDescription": "翻山铰子是四川巴中市平昌县的传统舞蹈，源于清咸丰年间，是一种以甩动铜铰子为特色的民间舞蹈。",
+      "openTime": "预约观看",
+      "story": "翻山铰子起源于民间祭祀活动，最初由\"跳端公\"的巫师表演，后逐渐演变为节庆舞蹈。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "铰子舞表演观摩",
+          "price": 50,
+          "duration": "约30分钟"
+        }
+      ],
+      "transport": "成都乘高铁至巴中站约2.5小时",
+      "duration": "1小时",
+      "city": "巴中"
+    },
+    {
+      "id": 29,
+      "name": "灯影牛肉制作技艺",
+      "shortName": "灯影",
+      "character": "牛",
+      "level": "provincial",
+      "levelText": "省级非遗",
+      "category": "传统技艺",
+      "studio": "达州灯影牛肉博物馆",
+      "location": "达州市通川区",
+      "lat": 31.21,
+      "lng": 107.47,
+      "position": {
+        "top": "49%",
+        "left": "82%"
+      },
+      "pinSize": 14,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "薄如蝉翼，灯影透纸的牛肉片",
+      "fullDescription": "灯影牛肉是四川达州的传统名吃，因肉片薄而宽、可以透过灯影、有皮影戏之效果而得名。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "灯影牛肉由清光绪年间达县人刘仲贵创制，以其独特的薄如纸片的工艺闻名。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "牛肉制作观摩+品尝",
+          "price": 30,
+          "duration": "约1小时"
+        }
+      ],
+      "transport": "成都乘高铁至达州站约2.5小时",
+      "duration": "1小时",
+      "city": "达州"
+    },
+    {
+      "id": 30,
+      "name": "苴却砚制作技艺",
+      "shortName": "苴却砚",
+      "character": "砚",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统手工艺",
+      "studio": "攀枝花苴却砚博物馆",
+      "location": "攀枝花市仁和区",
+      "lat": 26.5,
+      "lng": 101.74,
+      "position": {
+        "top": "83%",
+        "left": "14%"
+      },
+      "pinSize": 16,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "中国彩砚，石眼如星的瑰宝",
+      "fullDescription": "苴却砚因产于永仁县古称苴却而得名，是中国名砚之一，以其丰富的石品花纹、独特的石眼著称。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "苴却砚始于唐代，盛于明清，清宣统元年曾被送选巴拿马国际博览会获选。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "苴却砚博物馆参观",
+          "price": 0,
+          "duration": "约1小时"
+        },
+        {
+          "id": 2,
+          "name": "砚台雕刻体验",
+          "price": 188,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都飞攀枝花约1.5小时",
+      "duration": "2小时",
+      "city": "攀枝花"
+    },
+    {
+      "id": 31,
+      "name": "内江蜜饯制作技艺",
+      "shortName": "蜜饯",
+      "character": "蜜",
+      "level": "provincial",
+      "levelText": "省级非遗",
+      "category": "传统技艺",
+      "studio": "内江蜜饯体验坊",
+      "location": "内江市市中区",
+      "lat": 29.58,
+      "lng": 105.06,
+      "position": {
+        "top": "60%",
+        "left": "63%"
+      },
+      "pinSize": 14,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "甜城蜜饯，色味俱佳的甜蜜记忆",
+      "fullDescription": "内江蜜饯是四川省内江市的传统名产，起源于明代，以\"甜城\"之名为世人称道。",
+      "openTime": "周一至周六 09:00-17:00",
+      "story": "内江素有\"甜城\"之称，蜜饯制作历史可追溯到明朝。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "蜜饯制作观摩+品尝",
+          "price": 25,
+          "duration": "约1小时"
+        }
+      ],
+      "transport": "成都乘高铁至内江北站约40分钟",
+      "duration": "1小时",
+      "city": "内江"
+    },
+    {
+      "id": 32,
+      "name": "蜀派古琴",
+      "shortName": "古琴",
+      "character": "琴",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "表演艺术",
+      "studio": "成都蜀派古琴传习所",
+      "location": "成都市武侯区",
+      "lat": 30.64,
+      "lng": 104.04,
+      "position": {
+        "top": "53%",
+        "left": "50%"
+      },
+      "pinSize": 16,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "九霄环佩，巴蜀古琴的千年雅韵",
+      "fullDescription": "蜀派古琴是中国古琴艺术的重要流派之一，以\"峻急奔放、气势磅礴\"的演奏风格著称。",
+      "openTime": "预约体验",
+      "story": "蜀派古琴起源可追溯至汉代司马相如，他以一曲《凤求凰》打动卓文君，成为千古佳话。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "古琴文化讲解+名曲欣赏",
+          "price": 88,
+          "duration": "约1小时"
+        },
+        {
+          "id": 2,
+          "name": "古琴入门体验课",
+          "price": 198,
+          "duration": "约1.5小时"
+        }
+      ],
+      "transport": "市区内，地铁3号线衣冠庙站",
+      "duration": "1.5小时",
+      "city": "成都"
+    },
+    {
+      "id": 33,
+      "name": "阿坝藏戏",
+      "shortName": "藏戏",
+      "character": "藏",
+      "level": "world",
+      "levelText": "世界级非遗",
+      "category": "表演艺术",
+      "studio": "马尔康嘉绒藏戏传习所",
+      "location": "阿坝州马尔康市",
+      "lat": 31.9,
+      "lng": 102.22,
+      "position": {
+        "top": "32%",
+        "left": "30%"
+      },
+      "pinSize": 16,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "戴着面具的千年传奇",
+      "fullDescription": "藏戏是藏族戏剧的泛称，2009年列入世界非遗名录。阿坝藏戏以嘉绒藏戏和安多藏戏为代表。",
+      "openTime": "节庆期间演出",
+      "story": "藏戏起源于8世纪藏族的宗教艺术，14世纪噶举派僧人唐东杰布将佛教经典内容结合民间歌舞形式创作出藏戏。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "藏戏演出观演（需预约）",
+          "price": 60,
+          "duration": "约1.5小时"
+        }
+      ],
+      "transport": "成都茶店子客运站乘车至马尔康",
+      "duration": "半天",
+      "city": "阿坝"
+    },
+    {
+      "id": 34,
+      "name": "文昌出巡",
+      "shortName": "文昌",
+      "character": "昌",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "民俗节日",
+      "studio": "七曲山文昌文化景区",
+      "location": "绵阳市梓潼县七曲山",
+      "lat": 31.64,
+      "lng": 105.17,
+      "position": {
+        "top": "39%",
+        "left": "61%"
+      },
+      "pinSize": 16,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "文昌帝君巡行，千年庙会的浩荡古风",
+      "fullDescription": "文昌出巡是四川梓潼县的传统民俗活动，每年农历二月初三文昌帝君诞辰举行盛大巡游，是文昌文化的重要载体。",
+      "openTime": "农历二月初三（每年3月左右）",
+      "story": "文昌帝君即张亚子，相传为晋代人，因笃信孝道、行医济世被尊为文昌帝君，主管文运功名。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "七曲山庙会体验（期间限定）",
+          "price": 60,
+          "duration": "约3小时"
+        }
+      ],
+      "transport": "成都乘高铁至绵阳站约40分钟，转公交至梓潼",
+      "duration": "3小时",
+      "city": "绵阳"
+    },
+    {
+      "id": 35,
+      "name": "遂宁杂技",
+      "shortName": "杂技",
+      "character": "技",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "表演艺术",
+      "studio": "遂宁杂技团",
+      "location": "遂宁市船山区",
+      "lat": 30.53,
+      "lng": 105.59,
+      "position": {
+        "top": "54%",
+        "left": "66%"
+      },
+      "pinSize": 14,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "蜀艺奇葩，惊险绝伦的巴蜀杂技",
+      "fullDescription": "遂宁杂技是四川遂宁的传统表演艺术，以精湛技艺、惊险动作和巴蜀特色著称，多次登上国际舞台获奖。",
+      "openTime": "演出时间详见公告",
+      "story": "遂宁杂技源于民间杂耍，经过几代艺人传承发展，形成了独特的巴蜀杂技风格。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "杂技专场演出",
+          "price": 128,
+          "duration": "约90分钟"
+        }
+      ],
+      "transport": "成都乘高铁至遂宁站约1小时",
+      "duration": "1.5小时",
+      "city": "遂宁"
+    },
+    {
+      "id": 36,
+      "name": "安岳石刻",
+      "shortName": "安岳",
+      "character": "刻",
+      "level": "national",
+      "levelText": "国家级非遗",
+      "category": "传统美术",
+      "studio": "安岳石刻艺术博物馆",
+      "location": "资阳市安岳县",
+      "lat": 30.1,
+      "lng": 105.34,
+      "position": {
+        "top": "59%",
+        "left": "58%"
+      },
+      "pinSize": 16,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "中国石刻艺术之乡，东方维纳斯",
+      "fullDescription": "安岳石刻始于南北朝，盛于唐宋，现存摩崖造像10万余尊，有\"中国石刻艺术之乡\"美誉。",
+      "openTime": "周二至周日 08:30-18:00",
+      "story": "安岳石刻上承云冈、龙门，下启大足石刻，其中紫竹观音被誉为\"东方维纳斯\"。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "安岳石刻精华游（毗卢洞+圆觉洞）",
+          "price": 88,
+          "duration": "约3小时"
+        }
+      ],
+      "transport": "成都乘高铁至资阳北站约40分钟，转车至安岳",
+      "duration": "3小时",
+      "city": "资阳"
+    },
+    {
+      "id": 37,
+      "name": "广安云童舞",
+      "shortName": "云童",
+      "character": "童",
+      "level": "provincial",
+      "levelText": "省级非遗",
+      "category": "表演艺术",
+      "studio": "广安区文化馆",
+      "location": "广安市广安区",
+      "lat": 30.47,
+      "lng": 106.63,
+      "position": {
+        "top": "56%",
+        "left": "74%"
+      },
+      "pinSize": 14,
+      "image": "images/image_0_yi19x4.jpg",
+      "description": "云童跳端公，巴渝古舞的活化石",
+      "fullDescription": "云童舞是四川广安的传统民间舞蹈，源于古代祭祀舞蹈\"跳端公\"，具有浓郁的巴渝文化特色。",
+      "openTime": "节庆期间演出",
+      "story": "云童舞起源于唐代，原为祭祀神灵的舞蹈，后逐渐演变为节庆表演。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "云童舞表演观摩",
+          "price": 40,
+          "duration": "约30分钟"
+        }
+      ],
+      "transport": "成都乘高铁至广安南站约2小时",
+      "duration": "1小时",
+      "city": "广安"
+    },
+    {
+      "name": "藏戏",
+      "shortName": "藏戏",
+      "character": "藏",
+      "level": "world",
+      "category": "表演艺术",
+      "studio": "甘孜藏戏团",
+      "location": "甘孜州理塘县",
+      "lat": 30.0,
+      "lng": 100.27,
+      "description": "雪域高原的千年戏剧，面具下的神灵与人世",
+      "fullDescription": "藏戏是藏族戏曲剧种，起源于14世纪，融合了宗教仪式、民间歌舞和说唱艺术。2009年列入联合国教科文组织人类非物质文化遗产代表作名录。",
+      "openTime": "节庆期间演出（需预约）",
+      "story": "藏戏由唐东杰布创建，他为在雅鲁藏布江上修桥募捐，组织七姐妹演出，逐渐发展为藏戏。演员戴面具表演，唱腔高亢，动作粗犷有力。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "藏戏演出观演",
+          "price": 80,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都飞理塘或自驾G318",
+      "duration": "2小时",
+      "city": "甘孜",
+      "pinSize": 18,
+      "id": 38,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "世界级非遗"
+    },
+    {
+      "name": "青海热贡艺术四川分支",
+      "shortName": "热贡",
+      "character": "热",
+      "level": "world",
+      "category": "传统美术",
+      "studio": "阿坝热贡艺术传习所",
+      "location": "阿坝州若尔盖县",
+      "lat": 33.58,
+      "lng": 102.97,
+      "description": "唐卡、堆绣、雕塑于一体的藏传佛教艺术",
+      "fullDescription": "热贡艺术主要指唐卡、壁画、堆绣、雕塑等绘画造型艺术，以藏传佛教为核心内容。2009年列入人类非遗代表作名录。",
+      "openTime": "周一至周日 09:00-17:00",
+      "story": "热贡艺术发源于青海同仁县，随藏传佛教传播至四川阿坝地区。画师们用矿物颜料绘制唐卡，一幅精品往往耗时数月甚至数年。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "热贡艺术观摩",
+          "price": 50,
+          "duration": "约1小时"
+        }
+      ],
+      "transport": "成都自驾G213约6小时",
+      "duration": "1.5小时",
+      "city": "阿坝",
+      "pinSize": 16,
+      "id": 39,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "世界级非遗"
+    },
+    {
+      "name": "二十四节气四川农耕",
+      "shortName": "节气",
+      "character": "节",
+      "level": "world",
+      "category": "民俗节日",
+      "studio": "都江堰水利文化中心",
+      "location": "成都都江堰市",
+      "lat": 30.99,
+      "lng": 103.62,
+      "description": "天人合一的农耕智慧，都江堰放水节的千年传承",
+      "fullDescription": "二十四节气是中国人通过观察太阳周年运动而形成的时间知识体系。2016年列入人类非遗代表作名录。都江堰清明放水节是其重要实践之一。",
+      "openTime": "清明放水节期间 08:00-12:00",
+      "story": "每年清明，都江堰举行盛大的放水节仪式，纪念李冰父子治水功绩。砍杩槎放水的一刻，万众欢呼，延续了两千余年的农耕智慧。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "都江堰放水节观礼",
+          "price": 120,
+          "duration": "约4小时"
+        }
+      ],
+      "transport": "成都高铁至都江堰约30分钟",
+      "duration": "半天",
+      "city": "成都",
+      "pinSize": 18,
+      "id": 40,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "世界级非遗"
+    },
+    {
+      "name": "中国珠算蜀中算盘",
+      "shortName": "珠算",
+      "character": "算",
+      "level": "world",
+      "category": "传统技艺",
+      "studio": "成都算盘博物馆",
+      "location": "成都市锦江区",
+      "lat": 30.65,
+      "lng": 104.08,
+      "description": "方寸之间的计算智慧，指尖上的千年算术",
+      "fullDescription": "珠算是以算盘为工具进行数字计算的一种方法，被誉为中国的第五大发明。2013年列入人类非遗代表作名录。蜀中算盘制作精良，传承有序。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "珠算源于汉代，成熟于宋代。成都算盘博物馆收藏了数百把古算盘，最小的仅拇指大小。老一辈店员至今仍用算盘算账，噼啪声是老成都的记忆。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "算盘文化讲解+体验",
+          "price": 38,
+          "duration": "约1小时"
+        }
+      ],
+      "transport": "市区内地铁可达",
+      "duration": "1小时",
+      "city": "成都",
+      "pinSize": 15,
+      "id": 41,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "世界级非遗"
+    },
+    {
+      "name": "蜀派古琴艺术",
+      "shortName": "古琴",
+      "character": "琴",
+      "level": "national",
+      "category": "表演艺术",
+      "studio": "成都蜀派古琴传习所",
+      "location": "成都市武侯区",
+      "lat": 30.63,
+      "lng": 104.04,
+      "description": "七弦清音，蜀派古琴的流水高山",
+      "fullDescription": "古琴是中国最古老的弹拨乐器之一，2003年列入人类非遗。蜀派古琴是中国古琴的重要流派，以雄浑苍劲、节奏自由为特色。",
+      "openTime": "周六周日 14:00-18:00",
+      "story": "蜀派古琴始于唐代，司马相如的《凤求凰》便是千古绝唱。蜀派琴曲以《流水》最为著名，1977年被录入金唱片随旅行者号飞入太空。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "古琴文化讲解+名曲欣赏",
+          "price": 88,
+          "duration": "约1小时"
+        },
+        {
+          "id": 2,
+          "name": "古琴入门体验课",
+          "price": 198,
+          "duration": "约1.5小时"
+        }
+      ],
+      "transport": "市区内",
+      "duration": "1.5小时",
+      "city": "成都",
+      "pinSize": 16,
+      "id": 42,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "国家级非遗"
+    },
+    {
+      "name": "道明竹编",
+      "shortName": "道明",
+      "character": "道",
+      "level": "national",
+      "category": "传统手工艺",
+      "studio": "崇州道明竹艺村",
+      "location": "成都崇州市道明镇",
+      "lat": 30.7,
+      "lng": 103.55,
+      "description": "慈竹之乡的编织绝技，竹丝间的精巧天地",
+      "fullDescription": "道明竹编是四川成都崇州道明镇传统手工技艺，以慈竹为原料，编织品种丰富，被列入国家级非遗名录。竹艺村已成为乡村振兴典范。",
+      "openTime": "周一至周日 09:00-17:00",
+      "story": "道明镇自古盛产慈竹，家家户户皆编竹。竹编手艺人能将竹丝劈至0.1毫米，编织出瓷胎竹编、竹编书画等精美作品。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "竹艺村参观",
+          "price": 0,
+          "duration": "自由参观"
+        },
+        {
+          "id": 2,
+          "name": "竹编体验",
+          "price": 88,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都自驾约1小时",
+      "duration": "2小时",
+      "city": "成都",
+      "pinSize": 17,
+      "id": 43,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "国家级非遗"
+    },
+    {
+      "name": "渠县刘氏竹编",
+      "shortName": "渠竹",
+      "character": "渠",
+      "level": "national",
+      "category": "传统手工艺",
+      "studio": "渠县刘氏竹编传习所",
+      "location": "达州渠县",
+      "lat": 30.84,
+      "lng": 106.94,
+      "description": "竹丝织字画，薄如蝉翼的编织绝技",
+      "fullDescription": "渠县刘氏竹编以精细著称，能在竹丝上织出书法和山水画，被誉为东方艺术之花。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "刘氏竹编第三代传人刘嘉峰首创竹丝编织字画技艺，将一根竹子劈成数百根竹丝，编出的书法作品纤毫毕现。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "竹编字画观摩",
+          "price": 30,
+          "duration": "约1小时"
+        }
+      ],
+      "transport": "成都火车至达州约2.5小时",
+      "duration": "1.5小时",
+      "city": "达州",
+      "pinSize": 15,
+      "id": 44,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "国家级非遗"
+    },
+    {
+      "name": "荥经砂器烧制技艺",
+      "shortName": "荥砂",
+      "character": "砂",
+      "level": "national",
+      "category": "传统技艺",
+      "studio": "荥经砂器一条街",
+      "location": "雅安荥经县",
+      "lat": 29.79,
+      "lng": 102.85,
+      "description": "千年砂器，泥与火的黑色艺术",
+      "fullDescription": "荥经砂器距今有两千多年历史，以当地古城坪特有黄泥煤渣为原料，采用古法烧制，成品乌黑锃亮。",
+      "openTime": "周一至周日 08:00-18:00",
+      "story": "荥经砂器最壮观的是开窑瞬间——温度达1200度时，匠人用长钩挑起红通通的砂器，铺上木屑，顿时烈焰腾空，蔚为壮观。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "砂器制作观摩+开窑体验",
+          "price": 68,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都自驾G5约2小时",
+      "duration": "2小时",
+      "city": "雅安",
+      "pinSize": 16,
+      "id": 45,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "国家级非遗"
+    },
+    {
+      "name": "会理绿陶烧制技艺",
+      "shortName": "绿陶",
+      "character": "陶",
+      "level": "national",
+      "category": "传统技艺",
+      "studio": "会理绿陶文化产业园",
+      "location": "凉山会理市",
+      "lat": 26.66,
+      "lng": 102.25,
+      "description": "翠色入釉，千年绿陶的窑变之美",
+      "fullDescription": "会理绿陶以天然铜矿石为釉料，经高温窑变呈现翠绿色，距今已有八百年历史。",
+      "openTime": "周一至周日 09:00-17:00",
+      "story": "会理绿陶的秘方代代相传，釉色因窑温变化而千差万别，每一件都是独一无二的。匠人凭经验看火候，决定何时封窑。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "绿陶制作观摩+体验",
+          "price": 98,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "西昌自驾约2小时",
+      "duration": "2.5小时",
+      "city": "凉山",
+      "pinSize": 15,
+      "id": 46,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "国家级非遗"
+    },
+    {
+      "name": "川派盆景技艺",
+      "shortName": "盆景",
+      "character": "盆",
+      "level": "national",
+      "category": "传统技艺",
+      "studio": "成都盆景博览园",
+      "location": "成都市温江区",
+      "lat": 30.68,
+      "lng": 103.83,
+      "description": "方寸山水，蜀派盆景的诗意乾坤",
+      "fullDescription": "川派盆景以悬根露爪、苍古雄奇著称，与苏派、扬派、岭南派并称中国盆景四大流派。",
+      "openTime": "周一至周日 08:30-17:30",
+      "story": "川派盆景讲究三弯九倒拐，一棵树要修剪数十年方能成型。温江万春镇是川派盆景发源地，老匠人一生只侍弄几棵树。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "盆景文化讲解+修剪体验",
+          "price": 58,
+          "duration": "约1.5小时"
+        }
+      ],
+      "transport": "成都地铁17号线",
+      "duration": "1.5小时",
+      "city": "成都",
+      "pinSize": 15,
+      "id": 47,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "国家级非遗"
+    },
+    {
+      "name": "夹江年画",
+      "shortName": "夹江",
+      "character": "夹",
+      "level": "national",
+      "category": "传统美术",
+      "studio": "夹江年画研究所",
+      "location": "乐山夹江县",
+      "lat": 29.74,
+      "lng": 103.57,
+      "description": "木版丹青，蜀中年画的喜庆吉庆",
+      "fullDescription": "夹江年画与绵竹年画、梁平年画并称四川三大年画，以木版套色印刷，色彩艳丽。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "夹江年画选用当地特产竹纸和矿物颜料，一张年画要套印五六次色版。门神秦琼尉迟恭是最经典的题材。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "年画拓印体验",
+          "price": 68,
+          "duration": "约1.5小时"
+        }
+      ],
+      "transport": "成都高铁至乐山转公交",
+      "duration": "2小时",
+      "city": "乐山",
+      "pinSize": 15,
+      "id": 48,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "国家级非遗"
+    },
+    {
+      "name": "渠县三汇彩亭会",
+      "shortName": "彩亭",
+      "character": "亭",
+      "level": "national",
+      "category": "民俗节日",
+      "studio": "渠县三汇镇文化馆",
+      "location": "达州渠县三汇镇",
+      "lat": 30.95,
+      "lng": 107.08,
+      "description": "高台之上的童子奇观，渠县三汇的空中戏剧",
+      "fullDescription": "三汇彩亭会每年正月举行，以高约7米的彩亭为特色，亭上站儿童扮戏曲人物，由壮汉抬行巡街。",
+      "openTime": "正月十五前后",
+      "story": "三汇彩亭始于清光绪年间，距今百余年。彩亭设计巧妙，看似儿童凌空站立，实为隐藏铁架支撑，远观如仙人下凡。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "彩亭会观礼（期间限定）",
+          "price": 50,
+          "duration": "约3小时"
+        }
+      ],
+      "transport": "达州火车至渠县",
+      "duration": "半天",
+      "city": "达州",
+      "pinSize": 14,
+      "id": 49,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "国家级非遗"
+    },
+    {
+      "name": "格萨尔史诗",
+      "shortName": "格萨尔",
+      "character": "格",
+      "level": "national",
+      "category": "民间文学",
+      "studio": "色达格萨尔文化中心",
+      "location": "甘孜色达县",
+      "lat": 32.27,
+      "lng": 100.33,
+      "description": "世界最长的英雄史诗，雪域千年的传唱",
+      "fullDescription": "《格萨尔王传》是世界上最长的活态史诗，约100多万行，讲述格萨尔王降妖除魔的传奇。2009年列入人类非遗。",
+      "openTime": "周一至周日 09:00-17:00",
+      "story": "格萨尔史诗由说唱艺人仲肯口口相传，许多艺人不识字却能连唱数月。色达格萨尔文化中心收藏了大量手抄本和唐卡。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "格萨尔文化展参观",
+          "price": 40,
+          "duration": "约1.5小时"
+        }
+      ],
+      "transport": "成都自驾G317约8小时",
+      "duration": "2小时",
+      "city": "甘孜",
+      "pinSize": 16,
+      "id": 50,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "国家级非遗"
+    },
+    {
+      "name": "成都银花丝技艺",
+      "shortName": "银丝",
+      "character": "银",
+      "level": "provincial",
+      "category": "传统手工艺",
+      "studio": "成都银花丝厂",
+      "location": "成都市青羊区",
+      "lat": 30.67,
+      "lng": 104.02,
+      "description": "银丝如发，无胎成型的高超绝技",
+      "fullDescription": "成都银花丝以纯银为材，手工拉成细如发丝的银丝，编织成器，无需模具胎体，堪称一绝。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "银花丝匠人能将一根银条拉至0.1毫米细丝，编出的花瓶、首饰精巧绝伦。这项技艺全球仅成都独有。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "银花丝观摩+小件体验",
+          "price": 128,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "市区内",
+      "duration": "2小时",
+      "city": "成都",
+      "pinSize": 14,
+      "id": 51,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "省级非遗"
+    },
+    {
+      "name": "彭州白瓷烧制技艺",
+      "shortName": "白瓷",
+      "character": "瓷",
+      "level": "provincial",
+      "category": "传统技艺",
+      "studio": "彭州白瓷文化村",
+      "location": "成都彭州市",
+      "lat": 30.99,
+      "lng": 103.94,
+      "description": "磁峰白瓷，宋代遗韵的蜀中青白",
+      "fullDescription": "彭州磁峰白瓷始于宋代，以胎薄釉润、色如青天著称，是四川唯一宋代白瓷窑址。",
+      "openTime": "周一至周日 09:00-17:00",
+      "story": "磁峰窑宋代盛极一时，后湮没数百年。近年考古发掘后才重见天日，当地匠人复原古法，让白瓷重放光彩。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "白瓷制作体验",
+          "price": 88,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都自驾约1.5小时",
+      "duration": "2小时",
+      "city": "成都",
+      "pinSize": 13,
+      "id": 52,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "省级非遗"
+    },
+    {
+      "name": "藏医药浴法",
+      "shortName": "藏浴",
+      "character": "浴",
+      "level": "provincial",
+      "category": "传统技艺",
+      "studio": "甘孜藏医院",
+      "location": "甘孜康定市",
+      "lat": 30.05,
+      "lng": 101.96,
+      "description": "五味甘露药浴，雪域千年的疗愈智慧",
+      "fullDescription": "藏医药浴法以五种高原药材煮水沐浴，2018年列入人类非遗代表作名录。",
+      "openTime": "周一至周五 09:00-17:00",
+      "story": "藏医药浴选用圆柏、杜鹃、水柏枝等五味药材，煮水后浸浴全身，能祛风除湿、通络活血，是藏族人民千年的疗愈智慧。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "藏医药文化讲解+药浴体验",
+          "price": 268,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都飞康定或自驾G318",
+      "duration": "2.5小时",
+      "city": "甘孜",
+      "pinSize": 14,
+      "id": 53,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "省级非遗"
+    },
+    {
+      "name": "叙永苗族蜡染",
+      "shortName": "蜡染",
+      "character": "蜡",
+      "level": "provincial",
+      "category": "传统手工艺",
+      "studio": "叙永苗族蜡染传习所",
+      "location": "泸州叙永县",
+      "lat": 28.16,
+      "lng": 105.44,
+      "description": "蜡刀绘花，靛蓝染就的苗家记忆",
+      "fullDescription": "叙永苗族蜡染以蜂蜡为防染剂，用蜡刀在白布上绘图案，入靛蓝染缸着色，脱蜡后呈现蓝白花纹。",
+      "openTime": "周一至周日 09:00-17:00",
+      "story": "苗族姑娘从小学习蜡染，嫁衣上的每一朵花都由自己手绘。蜡染图案记录着苗族的迁徙史和神话传说。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "蜡染体验",
+          "price": 98,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "泸州自驾约3小时",
+      "duration": "2.5小时",
+      "city": "泸州",
+      "pinSize": 13,
+      "id": 54,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "省级非遗"
+    },
+    {
+      "name": "雨城雅鱼烹饪技艺",
+      "shortName": "雅鱼",
+      "character": "鱼",
+      "level": "provincial",
+      "category": "传统技艺",
+      "studio": "雅安雅鱼一条街",
+      "location": "雅安雨城区",
+      "lat": 29.98,
+      "lng": 103.01,
+      "description": "砂锅雅鱼，青衣江畔的千年鲜味",
+      "fullDescription": "雅鱼以青衣江野生齐口裂腹鱼为材，配荥经砂器炖煮，汤鲜肉嫩，为雅安三雅之一。",
+      "openTime": "周一至周日 11:00-21:00",
+      "story": "雅鱼以头藏宝剑（一形似宝剑的头骨）为奇，相传是女娲补天遗落的宝剑化入鱼头。砂锅炖煮最能保留鲜味。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "雅鱼品鉴+砂锅文化讲解",
+          "price": 158,
+          "duration": "约1.5小时"
+        }
+      ],
+      "transport": "成都高铁至雅安约1小时",
+      "duration": "2小时",
+      "city": "雅安",
+      "pinSize": 13,
+      "id": 55,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "省级非遗"
+    },
+    {
+      "name": "达州石桥火龙",
+      "shortName": "火龙",
+      "character": "龙",
+      "level": "provincial",
+      "category": "民俗节日",
+      "studio": "达州石桥镇文化站",
+      "location": "达州达川区石桥镇",
+      "lat": 31.3,
+      "lng": 107.5,
+      "description": "火龙翻腾，烧花绚烂的元宵狂欢",
+      "fullDescription": "石桥火龙始于清顺治年间，元宵节舞龙者赤膊上阵，观众以竹筒花筒喷射火花，场面壮观。",
+      "openTime": "正月十五",
+      "story": "石桥火龙最特别的是烧龙——舞龙者故意让观众喷烧花，火花越多越吉利。一夜下来，龙身烧得只剩骨架。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "火龙节观礼（期间限定）",
+          "price": 80,
+          "duration": "约3小时"
+        }
+      ],
+      "transport": "达州自驾约1小时",
+      "duration": "半天",
+      "city": "达州",
+      "pinSize": 13,
+      "id": 56,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "省级非遗"
+    },
+    {
+      "name": "成都糖画",
+      "shortName": "糖画",
+      "character": "糖",
+      "level": "city",
+      "category": "传统技艺",
+      "studio": "锦里糖画坊",
+      "location": "成都市武侯区锦里",
+      "lat": 30.64,
+      "lng": 104.04,
+      "description": "一勺糖浆绘万象，街头的甜蜜艺术",
+      "fullDescription": "成都糖画以铜勺为笔、糖浆为墨，在石板上绘出龙凤花鸟，是老成都最甜蜜的街头记忆。",
+      "openTime": "周一至周日 09:00-21:00",
+      "story": "糖画艺人转转盘定图案，转到龙便是最幸运的。一勺热糖在石板上飞舞，15秒成型，趁热粘上竹签，揭起就是一件可吃的艺术品。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "糖画制作体验",
+          "price": 20,
+          "duration": "约15分钟"
+        }
+      ],
+      "transport": "市区内",
+      "duration": "30分钟",
+      "city": "成都",
+      "pinSize": 12,
+      "id": 57,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "成都皮影戏",
+      "shortName": "皮影",
+      "character": "皮",
+      "level": "city",
+      "category": "表演艺术",
+      "studio": "成都皮影艺术博物馆",
+      "location": "成都市锦江区",
+      "lat": 30.66,
+      "lng": 104.09,
+      "description": "一块白布演千秋，光影间的蜀中百态",
+      "fullDescription": "成都皮影以牛皮雕刻，造型高大，色彩浓烈，唱腔融入川剧元素，是独特的四川皮影流派。",
+      "openTime": "周六周日 14:00-17:00",
+      "story": "成都皮影大者高达60厘米，动作灵活，能表演完整的川剧折子戏。幕布后的老艺人一手数签，唱念做打全凭一人。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "皮影演出观演+体验",
+          "price": 48,
+          "duration": "约1小时"
+        }
+      ],
+      "transport": "市区内",
+      "duration": "1小时",
+      "city": "成都",
+      "pinSize": 12,
+      "id": 58,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "新津龙舟会",
+      "shortName": "龙舟",
+      "character": "龙",
+      "level": "city",
+      "category": "民俗节日",
+      "studio": "新津南河湿地公园",
+      "location": "成都新津区",
+      "lat": 30.41,
+      "lng": 103.81,
+      "description": "端午竞渡南河上，千年水乡的龙舟盛会",
+      "fullDescription": "新津龙舟会始于唐代，每年端午在南河举行，是成都地区最盛大的龙舟赛事。",
+      "openTime": "端午节期间",
+      "story": "新津因水而兴，端午龙舟会是全年最热闹的日子。数十条龙舟竞渡南河，两岸万人观战，鞭炮齐鸣。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "龙舟会观礼（期间限定）",
+          "price": 30,
+          "duration": "约3小时"
+        }
+      ],
+      "transport": "成都地铁10号线",
+      "duration": "半天",
+      "city": "成都",
+      "pinSize": 12,
+      "id": 59,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "大邑刘氏庄园木雕",
+      "shortName": "庄园",
+      "character": "庄",
+      "level": "city",
+      "category": "传统美术",
+      "studio": "大邑安仁古镇",
+      "location": "成都大邑县安仁镇",
+      "lat": 30.59,
+      "lng": 103.51,
+      "description": "川西民居的雕梁画栋，安仁古镇的木雕遗韵",
+      "fullDescription": "大邑安仁木雕以建筑装饰为主，梁柱门窗皆有精美雕花，融合川西与中西风格。",
+      "openTime": "周一至周日 09:00-17:30",
+      "story": "安仁古镇现存明清至民国建筑群，刘氏庄园的木雕尤为精美，一个窗棂便雕有百鸟朝凤，耗时匠人数年之功。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "古建筑木雕鉴赏游",
+          "price": 40,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都自驾约1小时",
+      "duration": "2小时",
+      "city": "成都",
+      "pinSize": 12,
+      "id": 60,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "邛窑彩绘瓷",
+      "shortName": "邛窑",
+      "character": "邛",
+      "level": "city",
+      "category": "传统技艺",
+      "studio": "邛崃十方堂邛窑遗址",
+      "location": "成都邛崃市",
+      "lat": 30.42,
+      "lng": 103.46,
+      "description": "邛三彩的千年釉色，川南古窑的陶瓷华章",
+      "fullDescription": "邛窑始烧于南朝，是最早烧制高温釉下彩的窑口之一，邛三彩可与唐三彩媲美。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "邛窑遗址是四川最大的古陶瓷遗址，出土的邛三彩釉色斑斓。当地匠人复烧古邛窑，让千年釉色重放异彩。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "邛窑遗址参观+陶艺体验",
+          "price": 78,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都自驾约1.5小时",
+      "duration": "2小时",
+      "city": "成都",
+      "pinSize": 12,
+      "id": 61,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "蒲江雀舌茶制作技艺",
+      "shortName": "雀舌",
+      "character": "茶",
+      "level": "city",
+      "category": "传统技艺",
+      "studio": "蒲江成佳茶乡",
+      "location": "成都蒲江县",
+      "lat": 30.2,
+      "lng": 103.51,
+      "description": "早春嫩芽，雀舌尖尖的绿茶清香",
+      "fullDescription": "蒲江雀舌以清明前嫩芽为料，形似鸟雀舌尖，是四川绿茶的代表品种。",
+      "openTime": "采茶季 09:00-17:00",
+      "story": "蒲江成佳镇万亩茶园飘香，每到早春，采茶人天不亮便进园采茶。一锅雀舌需杀青、揉捻、烘干，全凭手感火候。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "采茶+制茶体验",
+          "price": 98,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都自驾约1小时",
+      "duration": "2.5小时",
+      "city": "成都",
+      "pinSize": 12,
+      "id": 62,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "崇州怀远三绝",
+      "shortName": "怀远",
+      "character": "怀",
+      "level": "city",
+      "category": "传统技艺",
+      "studio": "崇州怀远古镇",
+      "location": "成都崇州市怀远镇",
+      "lat": 30.78,
+      "lng": 103.4,
+      "description": "豆腐帘子冻糕叶儿粑，怀远三绝的蜀乡味道",
+      "fullDescription": "怀远三绝指豆腐帘子、冻糕、叶儿粑，是崇州怀远镇传承百年的特色小吃制作技艺。",
+      "openTime": "周一至周日 08:00-19:00",
+      "story": "怀远豆腐帘子以豆浆点卤后悬于竹帘制成，口感独特。老街上的黄老实、周三娘两家最为出名，排队也要尝。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "三绝制作体验+品尝",
+          "price": 58,
+          "duration": "约1.5小时"
+        }
+      ],
+      "transport": "成都自驾约1小时",
+      "duration": "2小时",
+      "city": "成都",
+      "pinSize": 12,
+      "id": 63,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "金堂沱江号子",
+      "shortName": "号子",
+      "character": "号",
+      "level": "city",
+      "category": "表演艺术",
+      "studio": "金堂县文化馆",
+      "location": "成都金堂县",
+      "lat": 30.86,
+      "lng": 104.41,
+      "description": "沱江船工的号子，水流石穿的力量之歌",
+      "fullDescription": "沱江号子是沱江船工拉纤时唱的劳动号子，高亢粗犷，节奏鲜明，是川江号子的重要分支。",
+      "openTime": "文化馆展厅 周一至周五",
+      "story": "沱江滩多水急，船工逆水行舟需合力拉纤。号子头领唱，众人应和，一声号子一身汗，号声盖过江水声。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "沱江号子文化讲解+演唱",
+          "price": 20,
+          "duration": "约40分钟"
+        }
+      ],
+      "transport": "成都自驾约1小时",
+      "duration": "1小时",
+      "city": "成都",
+      "pinSize": 11,
+      "id": 64,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "绵阳米粉制作技艺",
+      "shortName": "米粉",
+      "character": "粉",
+      "level": "city",
+      "category": "传统技艺",
+      "studio": "绵阳米粉文化街",
+      "location": "绵阳涪城区",
+      "lat": 31.46,
+      "lng": 104.75,
+      "description": "细如发丝的绵阳味道，一碗米粉的百年传承",
+      "fullDescription": "绵阳米粉以大米磨浆、蒸煮、压丝而成，细如发丝，汤清味鲜，是绵阳城市名片。",
+      "openTime": "周一至周日 06:00-12:00",
+      "story": "绵阳人的一天从一碗米粉开始。老店凌晨三点熬汤，骨头汤、牛肉汤、肥肠汤各有秘方，一碗仅5元，却传承百年。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "米粉制作体验+品鉴",
+          "price": 38,
+          "duration": "约1小时"
+        }
+      ],
+      "transport": "成都高铁至绵阳约40分钟",
+      "duration": "1.5小时",
+      "city": "绵阳",
+      "pinSize": 12,
+      "id": 65,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "广元女儿节",
+      "shortName": "女儿",
+      "character": "女",
+      "level": "city",
+      "category": "民俗节日",
+      "studio": "广元皇泽寺",
+      "location": "广元利州区",
+      "lat": 32.44,
+      "lng": 105.84,
+      "description": "纪念武则天的千年盛会，广元女儿的专属节日",
+      "fullDescription": "广元女儿节源于唐代，每年9月1日举行，纪念出生于广元的中国唯一女皇帝武则天。",
+      "openTime": "9月1日前后",
+      "story": "武则天生于广元，故里人民建皇泽寺纪念。女儿节当天，女性免费游园，凤舟赛、女儿歌会热闹非凡。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "女儿节文化游（期间限定）",
+          "price": 60,
+          "duration": "约3小时"
+        }
+      ],
+      "transport": "成都高铁至广元约1.5小时",
+      "duration": "半天",
+      "city": "广元",
+      "pinSize": 12,
+      "id": 66,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "南充丝绸织造",
+      "shortName": "南绸",
+      "character": "绸",
+      "level": "city",
+      "category": "传统手工艺",
+      "studio": "南充丝绸文化博物馆",
+      "location": "南充顺庆区",
+      "lat": 30.8,
+      "lng": 106.08,
+      "description": "绸都南充的丝光岁月，嘉陵江畔的千年织锦",
+      "fullDescription": "南充被誉为中国绸都，丝绸生产始于唐代，1915年南充丝绸在巴拿马万国博览会获金奖。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "南充曾是全国最大的丝绸出口基地，上世纪80年代丝绸厂遍布嘉陵江畔。如今博物馆保留了完整的老缫丝设备。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "丝绸博物馆参观+缫丝体验",
+          "price": 48,
+          "duration": "约1.5小时"
+        }
+      ],
+      "transport": "成都动车至南充约1小时",
+      "duration": "2小时",
+      "city": "南充",
+      "pinSize": 12,
+      "id": 67,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "宜宾面塑",
+      "shortName": "面塑",
+      "character": "面",
+      "level": "city",
+      "category": "传统美术",
+      "studio": "宜宾非遗展示中心",
+      "location": "宜宾翠屏区",
+      "lat": 28.77,
+      "lng": 104.62,
+      "description": "一捏一揉间，面团的七彩人间",
+      "fullDescription": "宜宾面塑以面粉为主料，调入彩色，捏塑成人物、花鸟、走兽，色彩艳丽，造型生动。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "面塑老艺人手中有乾坤，一块面团几分钟就变成孙悟空、关公。逢年过节摆摊，孩子们围得水泄不通。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "面塑体验",
+          "price": 48,
+          "duration": "约1.5小时"
+        }
+      ],
+      "transport": "成都高铁至宜宾约1.5小时",
+      "duration": "2小时",
+      "city": "宜宾",
+      "pinSize": 11,
+      "id": 68,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "资阳雁江柑橘栽培",
+      "shortName": "柑橘",
+      "character": "柑",
+      "level": "city",
+      "category": "传统技艺",
+      "studio": "雁江柑橘文化园",
+      "location": "资阳雁江区",
+      "lat": 30.13,
+      "lng": 104.65,
+      "description": "雁江蜜橘的百年甘甜，沱江畔的果乡文化",
+      "fullDescription": "雁江柑橘栽培逾百年，以皮薄汁多、甜酸适口著称，是资阳市地理标志产品。",
+      "openTime": "采摘季 09:00-17:00",
+      "story": "雁江老果农坚持用传统堆肥、人工授粉，一棵老橘树年产200斤。秋日满山金黄，空气中都是橘香。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "柑橘采摘体验",
+          "price": 30,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都自驾约1小时",
+      "duration": "2.5小时",
+      "city": "资阳",
+      "pinSize": 11,
+      "id": 69,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "攀枝花苴却砚",
+      "shortName": "苴却",
+      "character": "砚",
+      "level": "city",
+      "category": "传统手工艺",
+      "studio": "攀枝花苴却砚文化城",
+      "location": "攀枝花仁和区",
+      "lat": 26.5,
+      "lng": 101.74,
+      "description": "中国名砚新贵，彩石天然成画",
+      "fullDescription": "苴却砚以攀枝花苴却石雕刻，石含天然眼纹，色彩丰富，被誉为中国第五大名砚。",
+      "openTime": "周一至周日 09:00-17:00",
+      "story": "苴却砚最珍贵的是石眼——天然形成的彩色圆点，一颗上品石眼价值千金。匠人因石施艺，力求石眼巧妙点缀。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "砚台雕刻体验",
+          "price": 168,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都飞攀枝花约1小时",
+      "duration": "2.5小时",
+      "city": "攀枝花",
+      "pinSize": 12,
+      "id": 70,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "眉山东坡泡菜",
+      "shortName": "泡菜",
+      "character": "泡",
+      "level": "city",
+      "category": "传统技艺",
+      "studio": "眉山东坡泡菜文化博物馆",
+      "location": "眉山东坡区",
+      "lat": 30.08,
+      "lng": 103.83,
+      "description": "东坡先生的家乡味，千年泡菜的酸香传承",
+      "fullDescription": "眉山泡菜源于苏东坡时代，以老坛酸水为母水，泡制萝卜、辣椒、豇豆等，酸香脆爽。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "苏东坡不仅是文豪，更是美食家。相传他亲手腌制的泡菜配方传至今天，眉山泡菜产业年产值超百亿。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "泡菜制作体验",
+          "price": 38,
+          "duration": "约1小时"
+        }
+      ],
+      "transport": "成都高铁至眉山约30分钟",
+      "duration": "1.5小时",
+      "city": "眉山",
+      "pinSize": 12,
+      "id": 71,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "德阳潮扇",
+      "shortName": "潮扇",
+      "character": "扇",
+      "level": "city",
+      "category": "传统手工艺",
+      "studio": "德阳潮扇博物馆",
+      "location": "德阳旌阳区",
+      "lat": 31.13,
+      "lng": 104.4,
+      "description": "竹丝为骨绢为面，德阳潮扇的百年雅韵",
+      "fullDescription": "德阳潮扇始制于清末，以慈竹丝编扇骨，绢布绘山水花鸟，轻摇生风，雅致实用。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "潮扇曾为贡品进献慈禧太后。一把扇子需72道工序，竹丝细如发，编出的扇面薄如蝉翼。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "潮扇制作观摩+体验",
+          "price": 88,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都高铁至德阳约20分钟",
+      "duration": "2小时",
+      "city": "德阳",
+      "pinSize": 12,
+      "id": 72,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "遂宁观音绣",
+      "shortName": "观音绣",
+      "character": "观",
+      "level": "city",
+      "category": "传统手工艺",
+      "studio": "遂宁观音绣传习所",
+      "location": "遂宁船山区",
+      "lat": 30.54,
+      "lng": 105.57,
+      "description": "观音故里的绣艺，慈悲入针线",
+      "fullDescription": "遂宁被誉为观音故里，观音绣以观音文化为主题，融合蜀绣针法，绣品庄严慈悲。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "观音绣的绣娘多为当地女性，一幅千手观音像需绣两年。每针每线都含祈愿，绣前需净手焚香。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "观音绣观摩+小件体验",
+          "price": 98,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都动车至遂宁约50分钟",
+      "duration": "2小时",
+      "city": "遂宁",
+      "pinSize": 12,
+      "id": 73,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "内江夏布编织",
+      "shortName": "夏布",
+      "character": "夏",
+      "level": "city",
+      "category": "传统手工艺",
+      "studio": "内江隆昌夏布博物馆",
+      "location": "内江隆昌市",
+      "lat": 29.34,
+      "lng": 105.29,
+      "description": "千年苎麻织夏布，清凉透气的东方棉麻",
+      "fullDescription": "隆昌夏布以苎麻为原料手工织造，质地轻盈透气，曾远销日韩东南亚。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "隆昌是全国最大的夏布生产基地，一匹夏布要经剥麻、绩纱、织布等数十道工序。老织机嘎吱作响，是隆昌人的记忆。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "夏布编织体验",
+          "price": 68,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "成都高铁至内江约40分钟",
+      "duration": "2小时",
+      "city": "内江",
+      "pinSize": 12,
+      "id": 74,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "自贡龚扇",
+      "shortName": "龚扇",
+      "character": "龚",
+      "level": "city",
+      "category": "传统手工艺",
+      "studio": "自贡龚扇博物馆",
+      "location": "自贡自流井区",
+      "lat": 29.35,
+      "lng": 104.78,
+      "description": "竹丝薄如绢，龚扇绝天下",
+      "fullDescription": "自贡龚扇以慈竹丝编织，扇面薄如蝉翼，迎光可见花纹，被誉为中国一绝。",
+      "openTime": "周二至周日 09:00-17:00",
+      "story": "龚扇由龚爵五创制，一根竹丝劈成40根，编出的扇面可对折藏入袖中。一把精品龚扇耗时数月。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "龚扇制作观摩",
+          "price": 30,
+          "duration": "约1小时"
+        }
+      ],
+      "transport": "成都高铁至自贡约1小时",
+      "duration": "1.5小时",
+      "city": "自贡",
+      "pinSize": 12,
+      "id": 75,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "泸州分水油纸伞",
+      "shortName": "分水",
+      "character": "伞",
+      "level": "city",
+      "category": "传统手工艺",
+      "studio": "泸州分水岭镇油纸伞厂",
+      "location": "泸州江阳区分水岭镇",
+      "lat": 28.6,
+      "lng": 105.6,
+      "description": "满穿伞骨五色线，分水油纸伞的百年彩虹",
+      "fullDescription": "分水油纸伞始于明末清初，以竹为骨、皮纸为面、桐油覆面，伞面彩绘花鸟山水。",
+      "openTime": "周一至周日 09:00-17:00",
+      "story": "分水岭镇家家做伞，一把油纸伞要100多道工序。满穿伞骨的彩线是特色，五色线穿满伞骨，如彩虹倒挂。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "油纸伞手绘体验",
+          "price": 128,
+          "duration": "约2小时"
+        }
+      ],
+      "transport": "泸州自驾约1小时",
+      "duration": "2.5小时",
+      "city": "泸州",
+      "pinSize": 12,
+      "id": 76,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    },
+    {
+      "name": "雅安蒙顶山茶",
+      "shortName": "蒙顶",
+      "character": "蒙",
+      "level": "city",
+      "category": "传统技艺",
+      "studio": "名山蒙顶山茶文化博物馆",
+      "location": "雅安名山区",
+      "lat": 30.08,
+      "lng": 103.1,
+      "description": "扬子江心水，蒙山顶上茶",
+      "fullDescription": "蒙顶山茶始于西汉，是中国有文字记载最早的人工种茶，蒙顶甘露为四川十大名茶之首。",
+      "openTime": "采茶季 08:00-17:00",
+      "story": "西汉吴理真在蒙顶种下七棵茶树，被称为茶祖。蒙顶甘露每年清明前采摘，一芽一叶，制一斤干茶需5万芽头。",
+      "projects": [
+        {
+          "id": 1,
+          "name": "采茶+制茶+品鉴",
+          "price": 158,
+          "duration": "约3小时"
+        }
+      ],
+      "transport": "成都高铁至雅安转公交",
+      "duration": "3小时",
+      "city": "雅安",
+      "pinSize": 12,
+      "id": 77,
+      "image": "images/image_0_yi19x4.jpg",
+      "position": {
+        "top": "50%",
+        "left": "50%"
+      },
+      "levelText": "市级非遗"
+    }
+  ]
+}

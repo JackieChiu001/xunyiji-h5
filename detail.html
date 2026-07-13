@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <title>非遗详情 · 寻遗记</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="detail-page no-tabbar">
+  <div class="nav-bar transparent" id="navBar">
+    <div class="nav-back" id="navBack">
+      <div class="back-arrow"></div>
+    </div>
+    <div class="nav-title"></div>
+    <div class="nav-placeholder"></div>
+  </div>
+
+  <div class="cover-section">
+    <img class="cover-image" id="coverImage" src="" alt="">
+    <div class="cover-gradient"></div>
+    <div class="cover-watermark" id="coverWatermark"></div>
+    <div class="cover-content">
+      <span class="level-tag" id="levelTag"></span>
+      <h1 class="detail-title" id="detailTitle"></h1>
+      <div class="detail-studio" id="detailStudio"></div>
+      <div class="detail-location" id="detailLocation">📍</div>
+    </div>
+  </div>
+
+  <div class="detail-content">
+    <div class="content-section">
+      <div class="section-header">
+        <div class="section-line"></div>
+        <div class="section-title">技艺简介</div>
+        <div class="section-line"></div>
+      </div>
+      <p class="description-text" id="descriptionText"></p>
+    </div>
+
+    <div class="content-section">
+      <div class="section-header">
+        <div class="section-line"></div>
+        <div class="section-title">体验项目</div>
+        <div class="section-line"></div>
+      </div>
+      <div class="project-list" id="projectList"></div>
+    </div>
+
+    <div class="content-section">
+      <div class="section-header">
+        <div class="section-line"></div>
+        <div class="section-title">传承人故事</div>
+        <div class="section-line"></div>
+      </div>
+      <div class="story-card">
+        <div class="media-actions">
+          <button class="media-btn">🎧 听故事</button>
+          <button class="media-btn">▶ 看视频</button>
+        </div>
+        <p class="story-preview" id="storyPreview"></p>
+      </div>
+    </div>
+
+    <div class="open-info">
+      <span class="open-label">⏰ 开放时间</span>
+      <span class="open-value" id="openTime"></span>
+    </div>
+  </div>
+
+  <div class="bottom-bar">
+    <div class="action-icon-btn">
+      <div class="icon-circle">🎧</div>
+      <span>听故事</span>
+    </div>
+    <div class="action-icon-btn">
+      <div class="icon-circle">▶</div>
+      <span>看视频</span>
+    </div>
+    <button class="book-btn" id="bookBtn">立即预约体验</button>
+  </div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/detail.js" defer></script>
+</body>
+</html>

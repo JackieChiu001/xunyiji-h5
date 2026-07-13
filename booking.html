@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <title>预约体验 · 寻遗记</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="booking-page no-tabbar">
+  <div class="nav-bar solid">
+    <div class="nav-back" id="navBack"><div class="back-arrow"></div></div>
+    <div class="nav-title">预约体验</div>
+    <div class="nav-placeholder"></div>
+  </div>
+
+  <div class="content">
+    <div class="ich-booking-card" id="ichCard">
+      <div class="ich-thumb"><span class="thumb-char" id="bChar"></span></div>
+      <div class="ich-info">
+        <div class="ich-level" id="bLevel"></div>
+        <div class="ich-name" id="bName"></div>
+        <div class="ich-desc" id="bLocation">📍</div>
+      </div>
+    </div>
+
+    <div class="notice-bar" id="noticeBar">
+      ⏰ <span id="noticeText"></span>
+    </div>
+
+    <div class="booking-section">
+      <div class="section-title">选择体验项目</div>
+      <div class="project-list-b" id="projectListB"></div>
+    </div>
+
+    <div class="booking-section">
+      <div class="section-title">选择日期</div>
+      <div class="date-scroll">
+        <div class="date-list" id="dateList"></div>
+      </div>
+    </div>
+
+    <div class="booking-section">
+      <div class="section-title">选择时段</div>
+      <div class="time-list" id="timeList"></div>
+    </div>
+
+    <div class="booking-section">
+      <div class="section-title">人数</div>
+      <div class="counter">
+        <button class="counter-btn" id="minusBtn">−</button>
+        <div class="counter-num" id="countNum">1</div>
+        <button class="counter-btn" id="plusBtn">+</button>
+      </div>
+    </div>
+
+    <div class="booking-section">
+      <div class="section-title">联系方式</div>
+      <div style="border-radius:12px;overflow:hidden;border:1px solid var(--color-border);">
+        <div class="form-item">
+          <span class="form-label">姓名</span>
+          <input type="text" class="form-input" id="nameInput" placeholder="请输入姓名">
+        </div>
+        <div class="form-item">
+          <span class="form-label">手机号</span>
+          <input type="tel" class="form-input" id="phoneInput" placeholder="请输入手机号">
+        </div>
+      </div>
+    </div>
+
+    <div class="summary-card" id="summaryCard">
+      <div class="summary-row">
+        <span class="summary-label">项目</span>
+        <span class="summary-value" id="sumProject">-</span>
+      </div>
+      <div class="summary-row">
+        <span class="summary-label">日期时间</span>
+        <span class="summary-value" id="sumDateTime">-</span>
+      </div>
+      <div class="summary-row">
+        <span class="summary-label">人数</span>
+        <span class="summary-value" id="sumCount">1人</span>
+      </div>
+      <div class="summary-row">
+        <span class="summary-label">合计</span>
+        <span class="summary-price" id="sumPrice">¥0</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="booking-bottom">
+    <div class="total-info">
+      <div class="total-label">合计</div>
+      <div class="total-price" id="totalPrice">¥0</div>
+    </div>
+    <button class="submit-btn" id="submitBtn">确认预约</button>
+  </div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/booking.js" defer></script>
+</body>
+</html>

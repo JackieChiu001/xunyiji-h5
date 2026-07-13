@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <title>我的传记 · 寻遗记</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="story-page no-tabbar">
+  <div class="nav-bar transparent" id="navBar">
+    <div class="nav-back" id="navBack"><div class="back-arrow"></div></div>
+    <div class="nav-title"></div>
+    <div class="nav-actions">
+      <span class="nav-action">编辑</span>
+      <span class="nav-more">···</span>
+    </div>
+  </div>
+
+  <div class="story-cover">
+    <img class="story-cover-img" id="storyCoverImg" src="" alt="">
+    <div class="story-cover-grad"></div>
+    <div class="story-cover-watermark">记</div>
+    <div class="story-cover-content">
+      <div class="story-meta">
+        <span id="storyDate"></span>
+        <span>👁 <span id="storyViews"></span></span>
+        <span>👍 <span id="storyLikes"></span></span>
+      </div>
+      <h1 class="story-title" id="storyTitle"></h1>
+      <div class="story-subtitle" id="storySubtitle"></div>
+    </div>
+  </div>
+
+  <div class="article-body">
+    <div class="article-header">
+      <div class="author-avatar"><span class="a-text">寻</span></div>
+      <div class="author-info">
+        <div class="author-name">寻遗旅人</div>
+        <div class="publish-time" id="publishTime"></div>
+      </div>
+    </div>
+
+    <div id="articleContent"></div>
+
+    <div class="article-divider">
+      <div class="d-line"></div>
+      <div class="d-text">寻访足迹</div>
+      <div class="d-line"></div>
+    </div>
+
+    <div class="spots-list" id="spotsList"></div>
+  </div>
+
+  <div class="publish-bar">
+    <div class="publish-title">分享到</div>
+    <div class="platform-list">
+      <div class="platform-item">
+        <div class="p-icon wechat">微</div>
+        <div class="p-name">微信</div>
+      </div>
+      <div class="platform-item">
+        <div class="p-icon xhs">红</div>
+        <div class="p-name">小红书</div>
+      </div>
+      <div class="platform-item">
+        <div class="p-icon douyin">抖</div>
+        <div class="p-name">抖音</div>
+      </div>
+      <div class="platform-item">
+        <div class="p-icon weibo">博</div>
+        <div class="p-name">微博</div>
+      </div>
+    </div>
+    <div class="publish-btn" id="publishBtn">一键发布</div>
+  </div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/story.js" defer></script>
+</body>
+</html>

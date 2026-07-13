@@ -1,0 +1,18 @@
+{
+  "name": "寻遗记 · 四川非遗深度游",
+  "short_name": "寻遗记",
+  "description": "探索四川非遗文化，记录每一次寻访足迹",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#faf6ef",
+  "theme_color": "#b8412e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "images/sichuan-map.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

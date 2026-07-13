@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <title>非遗地图 · 寻遗记</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#b8412e">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="discover-page">
+  <div class="discover-top">
+    <div class="top-bar-inner">
+      <div class="logo">寻遗记</div>
+      <div class="search-box">
+        <div class="search-icon"></div>
+        <input type="text" id="searchInput" placeholder="搜索非遗/传承人">
+      </div>
+    </div>
+    <div class="filter-bar">
+      <div class="filter-list" id="filterList"></div>
+    </div>
+  </div>
+
+  <div class="map-container" id="mapContainer">
+    <div class="map-world" id="mapWorld">
+      <img class="map-bg" src="images/sichuan-map.svg" alt="四川省非遗地图">
+    </div>
+    <div class="zoom-controls">
+      <button class="zoom-btn" id="zoomIn" aria-label="放大">+</button>
+      <button class="zoom-btn" id="zoomOut" aria-label="缩小">−</button>
+      <button class="zoom-btn reset" id="zoomReset" aria-label="复位">⌂</button>
+    </div>
+    <div class="map-hint" id="mapHint">双指缩放 · 拖拽浏览</div>
+  </div>
+
+  <div class="detail-card" id="detailCard">
+    <div class="drag-handle"></div>
+    <div class="card-content" id="cardContent">
+      <div class="ich-thumb">
+        <span class="thumb-char" id="thumbChar">竹</span>
+      </div>
+      <div class="ich-info">
+        <div class="ich-level" id="ichLevel">国家级非遗</div>
+        <div class="ich-name" id="ichName">瓷胎竹编</div>
+        <div class="ich-desc" id="ichDesc">慈竹取节，竹丝细如发，依胎而成，五十二道工序方成器</div>
+      </div>
+    </div>
+    <div class="card-actions">
+      <button class="action-btn gold">🎧 听技艺故事</button>
+      <button class="action-btn red">▶ 看技艺视频</button>
+    </div>
+    <button class="book-btn" id="bookBtn">预约非遗体验</button>
+  </div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/index.js" defer></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js').catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>

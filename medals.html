@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <title>我的勋章 · 寻遗记</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="medals-page">
+  <div class="nav-bar solid">
+    <div class="nav-back" onclick="history.back()">
+      <div class="back-arrow"></div>
+    </div>
+    <div class="nav-title">我的勋章</div>
+    <div class="nav-right"></div>
+  </div>
+
+  <!-- 顶部统计卡 -->
+  <div class="medals-header">
+    <div class="medals-banner">
+      <div class="banner-left">
+        <div class="banner-num"><span id="unlockedCount">4</span><span class="banner-total">/8</span></div>
+        <div class="banner-label">已点亮勋章</div>
+      </div>
+      <div class="banner-right">
+        <div class="banner-chain">
+          <div class="chain-icon">⛓</div>
+          <div class="chain-text">
+            <div class="chain-title">区块链数字文创</div>
+            <div class="chain-sub">每枚勋章链上固化 · 唯一编号</div>
+          </div>
+        </div>
+        <div class="banner-benefit">
+          <span class="benefit-tag">工作室8折权益</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 九宫格勋章墙 -->
+  <div class="medals-grid" id="medalsGrid"></div>
+
+  <!-- 权益说明 -->
+  <div class="medals-rules">
+    <div class="rules-title">勋章权益说明</div>
+    <div class="rules-item">
+      <div class="rules-dot">1</div>
+      <div class="rules-text">完成非遗寻访体验后，自动获得该非遗的数字文创勋章</div>
+    </div>
+    <div class="rules-item">
+      <div class="rules-dot">2</div>
+      <div class="rules-text">勋章通过区块链固化，每枚具备唯一数字编号，永久持有</div>
+    </div>
+    <div class="rules-item">
+      <div class="rules-dot">3</div>
+      <div class="rules-text">凭勋章至对应非遗工作室/工坊消费，享8折专属优惠</div>
+    </div>
+    <div class="rules-item">
+      <div class="rules-dot">4</div>
+      <div class="rules-text">集齐全部8款勋章，解锁"非遗守护人"限定称号</div>
+    </div>
+  </div>
+
+  <!-- 勋章详情弹窗 -->
+  <div class="medal-detail-modal" id="medalDetailModal">
+    <div class="medal-detail-content">
+      <div class="medal-detail-close" id="medalDetailClose">✕</div>
+      <div class="medal-detail-body" id="medalDetailBody"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/medals.js" defer></script>
+</body>
+</html>
